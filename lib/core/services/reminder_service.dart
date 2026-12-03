@@ -187,6 +187,6 @@ class ReminderService extends GetxService {
 
   String _medicationLabel(ScheduledDose dose) {
     return '${dose.medicationName} ${DoseFormatter.quantity(dose.doseAmount)} '
-        '${dose.doseUnit.labelKey.tr}';
+        '${dose.doseUnit.labelKeyFor(dose.doseAmount).tr}';
   }
 }

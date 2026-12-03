@@ -57,7 +57,7 @@ class _UpNextRow extends StatelessWidget {
   Widget build(BuildContext context) {
     final TextTheme text = Theme.of(context).textTheme;
     final String amount =
-        '${DoseFormatter.quantity(dose.doseAmount)} ${dose.doseUnit.labelKey.tr}';
+        '${DoseFormatter.quantity(dose.doseAmount)} ${dose.doseUnit.labelKeyFor(dose.doseAmount).tr}';
     final String subtitle = '${dose.profileName} · $amount';
     final String time = DoseFormatter.minuteOfDay(dose.minuteOfDay);
 

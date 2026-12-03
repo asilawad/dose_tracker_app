@@ -25,7 +25,17 @@ part 'app_database.g.dart';
   tables: <Type>[Accounts, Profiles, Medications, DoseTimes, DoseLogs],
 )
 class AppDatabase extends _$AppDatabase {
-  AppDatabase() : super(driftDatabase(name: fileName));
+  AppDatabase()
+    : super(
+        driftDatabase(
+          name: fileName,
+          // Used only by the web build (portfolio demo).
+          web: DriftWebOptions(
+            sqlite3Wasm: Uri.parse('sqlite3.wasm'),
+            driftWorker: Uri.parse('drift_worker.js'),
+          ),
+        ),
+      );
 
   /// For tests: pass an in-memory executor.
   AppDatabase.forTesting(super.executor);

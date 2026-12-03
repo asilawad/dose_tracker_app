@@ -34,7 +34,7 @@ class ProfileMedicationTile extends StatelessWidget {
     final String? meal = medication.mealInstruction?.labelKey.tr;
     final String subtitle = <String>[
       '${DoseFormatter.quantity(medication.doseAmount)} '
-          '${medication.doseUnit.labelKey.tr}',
+          '${medication.doseUnit.labelKeyFor(medication.doseAmount).tr}',
       ?meal,
     ].join(' \u00B7 ');
 

@@ -495,7 +495,7 @@ class PdfReportService {
   }
 
   String _medicationTitle(String name, double amount, DoseUnit unit) {
-    return '$name ${DoseFormatter.quantity(amount)} ${unit.labelKey.tr}';
+    return '$name ${DoseFormatter.quantity(amount)} ${unit.labelKeyFor(amount).tr}';
   }
 
   Color _rateColor(double rate, AppColorTokens colors) {

@@ -73,7 +73,7 @@ class _MissedRow extends StatelessWidget {
                   Text(
                     '${entry.medicationName} '
                     '${DoseFormatter.quantity(entry.doseAmount)} '
-                    '${entry.doseUnit.labelKey.tr}',
+                    '${entry.doseUnit.labelKeyFor(entry.doseAmount).tr}',
                     maxLines: 2,
                     overflow: TextOverflow.ellipsis,
                     style: textTheme.titleMedium,

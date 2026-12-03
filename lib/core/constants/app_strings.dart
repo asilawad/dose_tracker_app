@@ -127,6 +127,7 @@ abstract final class AppStrings {
   static const String homeAddProfile = 'home_add_profile';
   static const String homeNoMedications = 'home_no_medications';
   static const String homeMedicationCount = 'home_medication_count';
+  static const String homeOneMedication = 'home_one_medication';
   static const String homeNoDosesToday = 'home_no_doses_today';
   static const String homeDosesProgress = 'home_doses_progress';
   static const String homeTakenToday = 'home_taken_today';
@@ -137,6 +138,7 @@ abstract final class AppStrings {
   static const String homeLowStockMessage = 'home_low_stock_message';
   static const String homeFamily = 'home_family';
   static const String homeMemberCount = 'home_member_count';
+  static const String homeOneMember = 'home_one_member';
   static const String a11yAddMedication = 'a11y_add_medication';
   static const String profileDetailTitle = 'profile_detail_title';
   static const String profileEditAction = 'profile_edit_action';
@@ -203,9 +205,11 @@ abstract final class AppStrings {
   static const String medsUnitIu = 'meds_unit_iu';
   static const String medsUnitMl = 'meds_unit_ml';
   static const String medsUnitPills = 'meds_unit_pills';
+  static const String medsUnitPill = 'meds_unit_pill';
   static const String medsFrequencyTitle = 'meds_frequency_title';
   static const String medsFrequencySubtitle = 'meds_frequency_subtitle';
   static const String medsFrequencyUnit = 'meds_frequency_unit';
+  static const String medsFrequencyUnitOne = 'meds_frequency_unit_one';
   static const String medsScheduleTitle = 'meds_schedule_title';
   static const String medsAddTime = 'meds_add_time';
   static const String medsEditTimeTitle = 'meds_edit_time_title';

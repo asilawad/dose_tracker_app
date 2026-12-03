@@ -43,7 +43,7 @@ class ReportLineCard extends StatelessWidget {
                     Text(
                       '${line.medicationName} '
                       '${DoseFormatter.quantity(line.doseAmount)} '
-                      '${line.doseUnit.labelKey.tr}',
+                      '${line.doseUnit.labelKeyFor(line.doseAmount).tr}',
                       maxLines: 2,
                       overflow: TextOverflow.ellipsis,
                       style: textTheme.titleMedium,

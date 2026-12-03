@@ -34,7 +34,7 @@ class MedicationFrequencyRow extends GetView<MedicationFormController> {
         Obx(
           () => AppStepper(
             valueLabel:
-                '${controller.form.frequency} ${AppStrings.medsFrequencyUnit.tr}',
+                '${controller.form.frequency} ${(controller.form.frequency == 1 ? AppStrings.medsFrequencyUnitOne : AppStrings.medsFrequencyUnit).tr}',
             onIncrement: controller.form.canIncreaseFrequency
                 ? controller.form.increaseFrequency
                 : null,

@@ -37,7 +37,7 @@ class DoseTile extends StatelessWidget {
 
   String get _subtitle {
     final String amount =
-        '${DoseFormatter.quantity(dose.doseAmount)} ${dose.doseUnit.labelKey.tr}';
+        '${DoseFormatter.quantity(dose.doseAmount)} ${dose.doseUnit.labelKeyFor(dose.doseAmount).tr}';
     final String? meal = dose.mealInstruction?.labelKey.tr;
     return <String>[
       if (showProfile) dose.profileName,

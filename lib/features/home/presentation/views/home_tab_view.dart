@@ -124,9 +124,11 @@ class _ProfilesList extends StatelessWidget {
               ],
               SectionHeader(
                 title: AppStrings.homeFamily.tr,
-                caption: AppStrings.homeMemberCount.trParams(<String, String>{
-                  'count': '${summaries.length}',
-                }),
+                caption: summaries.length == 1
+                    ? AppStrings.homeOneMember.tr
+                    : AppStrings.homeMemberCount.trParams(<String, String>{
+                        'count': '${summaries.length}',
+                      }),
               ),
               for (final ProfileSummary summary in summaries) ...<Widget>[
                 ProfileCard(

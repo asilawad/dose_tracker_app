@@ -107,6 +107,8 @@ class ProfileDetailView extends GetView<ProfileDetailController> {
                     title: AppStrings.profileAllMedications.tr,
                     subtitle: summary.medicationCount == 0
                         ? AppStrings.homeNoMedications.tr
+                        : summary.medicationCount == 1
+                        ? AppStrings.homeOneMedication.tr
                         : AppStrings.homeMedicationCount.trParams(
                             <String, String>{
                               'count': '${summary.medicationCount}',

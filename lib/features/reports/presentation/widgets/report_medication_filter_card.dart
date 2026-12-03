@@ -47,7 +47,7 @@ class ReportMedicationFilterCard extends GetView<ReportController> {
                     label:
                         '${line.medicationName} '
                         '${DoseFormatter.quantity(line.doseAmount)} '
-                        '${line.doseUnit.labelKey.tr}',
+                        '${line.doseUnit.labelKeyFor(line.doseAmount).tr}',
                     selected: selectedId == line.medicationId,
                     showCheck: true,
                     onTap: () => controller.selectMedication(line.medicationId),

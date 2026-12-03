@@ -23,6 +23,9 @@ class ProfileCard extends StatelessWidget {
     if (summary.medicationCount == 0) {
       return AppStrings.homeNoMedications.tr;
     }
+    if (summary.medicationCount == 1) {
+      return AppStrings.homeOneMedication.tr;
+    }
     return AppStrings.homeMedicationCount.trParams(<String, String>{
       'count': '${summary.medicationCount}',
     });

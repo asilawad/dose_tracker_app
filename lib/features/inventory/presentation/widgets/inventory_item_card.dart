@@ -35,7 +35,7 @@ class InventoryItemCard extends StatelessWidget {
     final AppColorTokens colors = context.appColors;
     final TextTheme textTheme = Theme.of(context).textTheme;
     final String amount =
-        '${DoseFormatter.quantity(item.doseAmount)} ${item.doseUnit.labelKey.tr}';
+        '${DoseFormatter.quantity(item.doseAmount)} ${item.doseUnit.labelKeyFor(item.doseAmount).tr}';
     final String title = '${item.medicationName} $amount';
 
     return AppCard(

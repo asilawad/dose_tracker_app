@@ -135,7 +135,7 @@ class ReminderScheduler extends GetxController {
               medicationLabel:
                   '${item.medicationName} '
                   '${DoseFormatter.quantity(item.doseAmount)} '
-                  '${item.doseUnit.labelKey.tr}',
+                  '${item.doseUnit.labelKeyFor(item.doseAmount).tr}',
               profileName: item.profileName,
               remaining: item.stockRemaining ?? 0,
             ),

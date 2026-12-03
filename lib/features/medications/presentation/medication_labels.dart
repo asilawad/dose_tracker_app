@@ -12,6 +12,13 @@ extension DoseUnitLabel on DoseUnit {
       DoseUnit.pills => AppStrings.medsUnitPills,
     };
   }
+
+  /// Like [labelKey], but "1 pill" instead of "1 pills".
+  String labelKeyFor(double amount) {
+    return this == DoseUnit.pills && amount == 1
+        ? AppStrings.medsUnitPill
+        : labelKey;
+  }
 }
 
 /// The translation key of each meal instruction.
